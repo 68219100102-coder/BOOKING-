@@ -68,7 +68,7 @@ if st.button("ยืนยันการจองตั๋ว"):
         st.subheader("สรุปข้อมูลการจอง")
 
         st.write("ชื่อผู้จอง:", name)
-        st.write("จังหวัดที่เดินทาง:เชียงใหม่", province)
+        st.write("จังหวัดที่เดินทาง:เชียงใหม่", ticket)
         st.write("วันที่เดินทาง:", travel_date)
         st.write("จำนวน:", quantity, "ท่าน")
         st.write("ราคาต่อท่าน:", f"{price:,}", "บาท")
