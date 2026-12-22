@@ -69,7 +69,7 @@ if st.button("ยืนยันการจองตั๋ว"):
 
         st.write("ชื่อผู้จอง:", name)
         st.write("จังหวัดที่เดินทาง:เชียงใหม่", ticket)
-        st.write("วันที่เดินทาง:", travel_date)
+        st.write("วันที่เดินทาง:", travel_date.strftime("%d/%m/%Y"))
         st.write("จำนวน:", quantity, "ท่าน")
         st.write("ราคาต่อท่าน:", f"{price:,}", "บาท")
 
